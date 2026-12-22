@@ -14,7 +14,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.source>8</maven.compiler.source>
     <integrationTestingJDK>8</integrationTestingJDK>
-    <integrationTestingJDKRange>[1.8,1.9)</integrationTestingJDKRange>
+    <integrationTestingJDKRange>[8,9)</integrationTestingJDKRange>
     <maven.compiler.target>8</maven.compiler.target>
   </properties>
 
